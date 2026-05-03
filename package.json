@@ -1,0 +1,50 @@
+{
+  "name": "trello-mcp",
+  "version": "1.0.0",
+  "description": "Local MCP server for Trello (Atlassian) — boards, lists, cards, attachments, checklists, labels, members, search.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "trello-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "trello",
+    "atlassian",
+    "model-context-protocol",
+    "claude",
+    "openai"
+  ],
+  "license": "MIT",
+  "author": "pechondra",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pechondra/trello-mcp.git"
+  },
+  "homepage": "https://github.com/pechondra/trello-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/pechondra/trello-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "undici": "^6.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "typescript": "^5.5.3"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "README.cs.md"
+  ]
+}
